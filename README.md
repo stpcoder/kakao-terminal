@@ -6,6 +6,12 @@ This repository is a local KakaoTalk control toolkit for people who want termina
 
 간단히 말하면, 카카오톡을 터미널과 에이전트에서 다루기 위한 macOS 도구입니다. 방 목록 보기, 특정 톡방 열기, 최근 메시지 읽기, 감시, 승인 후 전송 같은 흐름을 CLI와 skill 형태로 제공합니다.
 
+This is an independent, community project and is not affiliated with Kakao. It
+operates the desktop app through Accessibility, so it requires a signed-in,
+visible macOS session and may need updates when the app's interface changes.
+Conversation data and generated logs can be sensitive; review them before
+sharing. Sending messages should be explicitly approved by the user.
+
 ## Manual overview
 
 Use this repository in one of three ways.
@@ -166,7 +172,12 @@ TUI keyboard behavior:
 - Accessibility permission granted to the terminal or editor host
 - KakaoTalk open with the Chats tab visible
 
-The public skill setup checklist lives in [`.claude/skills/kakao-terminal/references/prereqs.md`](/Users/taehoje/space/kakao-terminal/.claude/skills/kakao-terminal/references/prereqs.md).
+The public skill setup checklist lives in [`.claude/skills/kakao-terminal/references/prereqs.md`](.claude/skills/kakao-terminal/references/prereqs.md).
+
+## License
+
+This project is available under the [MIT License](LICENSE). Third-party
+dependencies are distributed under their own licenses.
 
 ## Public skill layout
 
